@@ -1,0 +1,22 @@
+index.html<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luyện nói Tiếng Trung với AI</title>
+</head>
+<body>
+  <h1>Chào mừng bạn đến với trang luyện nói tiếng Trung!</h1>
+  <p>Nhấn nút để bắt đầu nói:</p>
+
+  <button onclick="startSpeak()">🎤 Bắt đầu luyện nói</button>
+
+  <script>
+    function startSpeak() {
+      const utterance = new SpeechSynthesisUtterance("你好！我们一起练习中文吧！");
+      utterance.lang = "zh-CN";
+      speechSynthesis.speak(utterance);
+    }
+  </script>
+</body>
+</html>
